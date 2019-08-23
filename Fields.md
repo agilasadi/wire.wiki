@@ -86,7 +86,7 @@ The key for **belonsTo ** field should be same as the `column_name` in the given
 
 Unfortunately, Polymorphic fields are not allowed yet: `morphOne`, `morphTo`, and `morphMany`.
 
-## Storagefields
+## Storage Fields
 Foor `Storage` fields, if you do not define `disk`, it will store the file into `public`, also do not forget to run `php artisan storage:link` to add a symbolic link to the `/public` directory.
 
 ### Image Field
