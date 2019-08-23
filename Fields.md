@@ -1,4 +1,4 @@
-# Fields
+
 Although Wire configures field parameters of your model out of the box. You still need to modify them with more conventional types so it will output and insert the proper data.
 
 A field would most likely look like:
