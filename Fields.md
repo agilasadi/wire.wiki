@@ -109,3 +109,13 @@ File field allows you to store any kind of file into the application. It's not a
 ],
 ```
 Uploading fiels to CDN will be allowed in feature versions.
+
+### Select field
+In addition to relational selectable fields, you can also have a selection field with hardcoded options
+```
+'is_featured' => [
+	"type" => "select",
+	"options" => ["0" => "disabled", "1" => "active"],
+	'available_in' => ['show', "index", 'create']
+],
+```
