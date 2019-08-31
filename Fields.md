@@ -65,8 +65,7 @@ The key for **belonsTo ** field should be same as the `column_name` in the given
     'type' => 'hasOne',
     'method' => 'detail',
     'identifier' => FooDetail::class,
-    'available_in' => ['create', 'edit', 'show'],
-    'rules' => 'array|max:5|required'
+    'available_in' => ['show'],
 ],
 ```
 
@@ -79,8 +78,7 @@ The key for **belonsTo ** field should be same as the `column_name` in the given
     'type' => 'hasMany',
     'method' => 'details',
     'identifier' => FooDetail::class,
-    'available_in' => ['create', 'edit', 'show'],
-    'rules' => 'array|max:5|required'
+    'available_in' => ['show'],
 ],
 ```
 
