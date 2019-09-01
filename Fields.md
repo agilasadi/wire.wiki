@@ -112,8 +112,17 @@ Uploading fiels to CDN will be allowed in feature versions.
 In addition to relational selectable fields, you can also have a selection field with hardcoded options
 ```
 'is_featured' => [
-	"type" => "select",
-	"options" => ["0" => "disabled", "1" => "active"],
-	'available_in' => ['show', "index", 'create']
+    "type" => "select",
+    "options" => ["0" => "disabled", "1" => "active"],
+    'available_in' => ['show', "index", 'create']
+],
+```
+
+### Boolean field
+You can also set a boolean field
+```
+'is_featured' => [
+   "type" => "boolean",
+   'available_in' => ['show', "index", 'create', 'edit']
 ],
 ```
