@@ -33,10 +33,10 @@ To create a relationship between one `identifier` and another, you need to defin
 ### Belongs To
 ```
 'category_id' => [
-	'type' => 'belongsTo',
-	'method' => 'category',
-	'identifier' => Category::class,
-	'available_in' => ['index', 'create', 'show', 'edit'],
+    'type' => 'belongsTo',
+    'method' => 'category',
+    'identifier' => Category::class,
+    'available_in' => ['index', 'create', 'show', 'edit'],
 ],
 ```
 
@@ -91,9 +91,9 @@ Foor `Storage` fields, if you do not define `disk`, it will store the file into 
 In addition to all of the available fields, there is an image field which will allow you to upload an image and automatically insert it into the table with the data. It's only stored when the entire object is validated including the image. But by default, the image will be randomly named.
 ```
 'icon' => [
-	'type' => 'image',
-	'disk' => "public",
-	'available_in' => ['index', 'create', 'show', 'edit'],
+    'type' => 'image',
+    'disk' => "public",
+    'available_in' => ['index', 'create', 'show', 'edit'],
 ],
 ```
 
@@ -101,9 +101,9 @@ In addition to all of the available fields, there is an image field which will a
 File field allows you to store any kind of file into the application. It's not any different than the image field
 ```
 'resume' => [
-	'type' => 'file',
-	'disk' => "resume",
-	'available_in' => ['index', 'create', 'show', 'edit'],
+    'type' => 'file',
+    'disk' => "resume",
+    'available_in' => ['index', 'create', 'show', 'edit'],
 ],
 ```
 Uploading fiels to CDN will be allowed in feature versions.
@@ -122,7 +122,7 @@ In addition to relational selectable fields, you can also have a selection field
 You can also set a boolean field
 ```
 'is_featured' => [
-   "type" => "boolean",
-   'available_in' => ['show', "index", 'create', 'edit']
+    "type" => "boolean",
+    'available_in' => ['show', "index", 'create', 'edit']
 ],
 ```
