@@ -14,7 +14,7 @@ php artisan vendor:publish --provider="Rapkit\Wire\WireServiceProvider"
 ```
 You will also need to register a service provider that has been published to modify some of the functionalities of Wire.
 
-You will either need to register it in **config/app.php**
+Either register it in **config/app.php**
 ```
 App\Providers\WireServiceProvider::class,
 ```
